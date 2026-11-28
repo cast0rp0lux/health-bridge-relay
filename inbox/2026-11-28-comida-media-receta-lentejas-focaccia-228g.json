@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "b2c6e941-7a53-4d80-9f12-6c3e5a8d7041",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "2026-11-28-lunch-half-lentils-focaccia-228g",
+  "name": "Media receta de lentejas y 228 g de focaccia",
+  "kcal": "1424",
+  "fat": "42.2",
+  "protein": "64.2",
+  "carbs": "175.6",
+  "meal": "lunch",
+  "ts": "1795874400000"
+}
