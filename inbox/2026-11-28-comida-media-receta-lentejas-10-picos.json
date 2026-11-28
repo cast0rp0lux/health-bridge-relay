@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "8b71c4e2-6d39-4a85-bf10-2c7e9d5a6043",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "2026-11-28-lunch-half-lentils-picos",
+  "name": "Media receta de lentejas con 10 picos reventados",
+  "kcal": "807",
+  "protein": "44.5",
+  "carbs": "112.6",
+  "fat": "20.3",
+  "meal": "lunch",
+  "ts": "1795874400000"
+}
