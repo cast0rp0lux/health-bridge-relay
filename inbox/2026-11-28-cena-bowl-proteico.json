@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "7c3a91e5-4b62-4d80-ae17-9f2c6b5d8043",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "2026-11-28-dinner-protein-bowl",
+  "name": "Bowl proteico: yogur griego, plátano, whey, avena y crunchy",
+  "kcal": "522",
+  "fat": "9.9",
+  "protein": "44.9",
+  "carbs": "63.4",
+  "meal": "dinner",
+  "ts": "1795899600000"
+}
