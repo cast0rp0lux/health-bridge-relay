@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "8d21c4a7-6f39-4b82-ae15-9c3f7d2b6048",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "2026-11-29-dinner-pasta-cream-shiitake-york-donut-polvorones",
+  "name": "Cena: pasta con nata, shiitake, jamón York, donut relleno y polvorones",
+  "kcal": "1959",
+  "protein": "59.5",
+  "carbs": "260.2",
+  "fat": "75.2",
+  "meal": "dinner",
+  "ts": "1795982400000"
+}
