@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "91e6b3a4-7c52-4d80-af12-5b3e8d6c7049",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "2026-11-29-lunch-shake-yogurt-fruit",
+  "name": "Batido: leche semidesnatada, plátano, whey, avena, frutos rojos y yogur griego",
+  "kcal": "514",
+  "fat": "9.8",
+  "protein": "45.1",
+  "carbs": "63.4",
+  "meal": "lunch",
+  "ts": "1795960800000"
+}
