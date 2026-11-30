@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "d5f7a1c9-3b64-4e82-9a15-6c2f8d4b7031",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "2026-11-30-lunch-protein-oat-milk-rye-toast-butter",
+  "name": "Comida: batido de proteína con leche de avena y tostada pequeña de centeno con mantequilla",
+  "kcal": "311",
+  "protein": "27.2",
+  "carbs": "28",
+  "fat": "9.6",
+  "meal": "lunch",
+  "ts": "1796047200000"
+}
