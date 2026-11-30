@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "4e7a9c2d-6b51-4f83-a9d2-7c5e1b8f6043",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "2026-11-30-dinner-half-lentils-picos-yogurt-banana-whey-crunchy",
+  "name": "Cena: media receta de lentejas, picos reventados y yogur con plátano, whey y crunchy",
+  "kcal": "1258",
+  "protein": "85.9",
+  "carbs": "143.5",
+  "fat": "32.8",
+  "meal": "dinner",
+  "ts": "1796072400000"
+}
