@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "c9e6a2f1-5d73-4b80-9a14-7c3f6d8b5029",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "2026-12-01-dinner-yogurt-whey-crunchy",
+  "name": "Cena: yogur griego ligero con whey y muesli Crunchy",
+  "kcal": "266.2",
+  "protein": "34.39",
+  "carbs": "17.2",
+  "fat": "5.68",
+  "meal": "dinner",
+  "ts": "1796068800000"
+}
