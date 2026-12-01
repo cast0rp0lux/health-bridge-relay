@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "b6c3e8a1-4d72-4f90-8c25-7a1e5d9b6042",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "2026-12-01-lunch-pasta-cream-bacon-cheese-steak-fries-bread",
+  "name": "Comida: pasta con nata, bacon y queso; filete con patatas fritas y pan",
+  "kcal": "1850",
+  "protein": "80",
+  "carbs": "170",
+  "fat": "96",
+  "meal": "lunch",
+  "ts": "1796124000000"
+}
