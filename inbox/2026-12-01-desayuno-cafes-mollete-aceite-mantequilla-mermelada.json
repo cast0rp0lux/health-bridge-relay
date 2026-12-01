@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "a7d2c9e4-5b61-4f83-9c2a-6e8d1b5f7043",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "2026-12-01-breakfast-three-milky-coffees-mollete-oil-butter-jam",
+  "name": "Desayuno: 3 cafés con leche y mollete con aceite, mantequilla y mermelada",
+  "kcal": "680",
+  "protein": "23.8",
+  "carbs": "83.3",
+  "fat": "27",
+  "meal": "breakfast",
+  "ts": "1796112000000"
+}
