@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "e3a8c1f6-5d72-4b90-8c14-7f2e6a9d5031",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "2026-12-02-breakfast-three-coffees-semi-skimmed-large-bakery-croissant",
+  "name": "Desayuno: tres cafés con leche semidesnatada y croissant grande de panadería",
+  "kcal": "593",
+  "protein": "22.5",
+  "carbs": "61.6",
+  "fat": "29.5",
+  "meal": "breakfast",
+  "ts": "1796198400000"
+}
