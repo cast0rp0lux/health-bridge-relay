@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "2f7c9a41-6d83-4b20-9e15-a8c3f6d70251",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "meal-2026-12-02-lunch-01",
+  "name": "Chili con carne con arroz",
+  "kcal": "895",
+  "protein": "42.5",
+  "carbs": "124.7",
+  "fat": "21.1",
+  "meal": "comida",
+  "ts": "1796211000000"
+}
