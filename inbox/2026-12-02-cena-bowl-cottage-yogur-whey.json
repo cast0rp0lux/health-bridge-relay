@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "8a4d2f71-9c63-4e20-b5a8-1f7d3c6e9024",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "meal-2026-12-02-dinner-01",
+  "name": "Cena bowl de cottage, yogur, fruta, avena y whey",
+  "kcal": "554",
+  "protein": "52.8",
+  "carbs": "57.5",
+  "fat": "12.9",
+  "meal": "cena",
+  "ts": "1796245200000"
+}
