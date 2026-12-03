@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "6f3a9d21-8c47-4e52-a1b6-9d0c3f7e8254",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "nutrition-2026-12-03-lunch",
+  "name": "Pan de avena con atún, cottage y yogur con whey",
+  "kcal": "748",
+  "protein": "74.5",
+  "carbs": "49.4",
+  "fat": "26.6",
+  "meal": "comida",
+  "ts": "1796302020000"
+}
