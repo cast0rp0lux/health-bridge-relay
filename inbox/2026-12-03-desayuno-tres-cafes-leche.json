@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "c71e5a93-2d84-4f60-a9b3-7e1c5d8f2046",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "meal-2026-12-03-breakfast-01",
+  "name": "Tres cafés con leche semidesnatada",
+  "kcal": "228",
+  "protein": "15.3",
+  "carbs": "23.8",
+  "fat": "7.9",
+  "meal": "desayuno",
+  "ts": "1796284800000"
+}
