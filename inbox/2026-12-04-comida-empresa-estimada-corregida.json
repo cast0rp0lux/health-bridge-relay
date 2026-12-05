@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1",
+  "operationId": "d3b7a91e-5c42-4f86-a120-9e6d3c8b7514",
+  "operationType": "create",
+  "type": "nutrition",
+  "id": "nutrition-2026-12-04-comida-1200-corrected",
+  "name": "Registro estimado del día 4 de diciembre",
+  "kcal": "2517",
+  "protein": "70",
+  "carbs": "426",
+  "fat": "49",
+  "meal": "comida",
+  "ts": "1796382000000"
+}
