@@ -1,14 +1,14 @@
 {
-  "schemaVersion": "1",
-  "operationId": "a84d1f72-6c39-4b85-9e21-7f03c5d8a641",
-  "operationType": "create",
-  "type": "nutrition",
-  "id": "nutrition-2026-12-04-comida-1200",
-  "name": "Registro estimado del día 4 de diciembre",
-  "kcal": "2517",
-  "protein": "70",
-  "carbs": "426",
-  "fat": "49",
-  "meal": "comida",
-  "ts": "1796468400000"
+    "schemaVersion": "1",
+    "operationId": "a84d1f72-6c39-4b85-9e21-7f03c5d8a641",
+    "operationType": "create",
+    "type": "nutrition",
+    "id": "nutrition-2026-12-04-comida-1200",
+    "name": "Registro estimado del día 4 de diciembre",
+    "kcal": "2517",
+    "protein": "70",
+    "carbs": "426",
+    "fat": "49",
+    "meal": "comida",
+    "ts": "1796468400000"
 }
